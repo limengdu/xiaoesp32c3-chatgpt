@@ -282,7 +282,6 @@ void loop()
 {
   switch(currentState){
     case do_webserver_index:
-      Serial.println("Web Production Task Launch");
       client1 = server.available();              // Check if the client is connected
       if (client1){
         Serial.println("New Client.");           // print a message out the serial port
